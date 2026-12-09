@@ -1,20 +1,20 @@
 {
-  "name": "python_redis_lock",
-  "package": "python-redis-lock",
-  "version": "1.0.0",
-  "title": "مكتبة python_redis_lock — مكتبة redis_lock للغة APL للغة APL",
-  "description": "مكتبة redis_lock للغة APL. كلمات عربية للغة APL تلف حزمة redis_lock.",
-  "entry": "python_redis_lock_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-redis-lock"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_redis_lock"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_redis_lock"
+ "name": "python_redis_lock",
+ "package": "python-redis-lock",
+ "version": "1.0.0",
+ "title": "مكتبة python_redis_lock للغة APL",
+ "description": "مكتبة redis_lock للغة APL. كلمات عربية للغة APL تلف حزمة redis_lock.",
+ "entry": "python_redis_lock_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-redis-lock"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_redis_lock"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_redis_lock"
 }
