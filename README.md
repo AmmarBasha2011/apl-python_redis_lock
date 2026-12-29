@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة python_redis_lock للغة APL
 
 مكتبة redis_lock للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `redis_lock`.
